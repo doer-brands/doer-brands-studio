@@ -1,6 +1,6 @@
 {
   "id": "20261125-ab65f2",
-  "status": "approved",
+  "status": "posted",
   "theme": "white",
   "post": {
     "pillar": "Bold",
@@ -15,5 +15,7 @@
     "slide_2.png",
     "slide_3.png"
   ],
-  "created": "2026-11-25T04:23:51.204444+00:00"
+  "created": "2026-11-25T04:23:51.204444+00:00",
+  "media_id": "18099041789267474",
+  "posted": "2026-11-29T22:52:06.199886+00:00"
 }
