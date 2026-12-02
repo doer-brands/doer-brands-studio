@@ -1,6 +1,6 @@
 {
   "id": "20261125-f57645",
-  "status": "approved",
+  "status": "posted",
   "theme": "white",
   "post": {
     "quote": "Do what you can, with what you've got, where you are.",
@@ -25,5 +25,7 @@
     "slide_2.png",
     "slide_3.png"
   ],
-  "created": "2026-11-25T00:26:47.639747+00:00"
+  "created": "2026-11-25T00:26:47.639747+00:00",
+  "media_id": "18391262173239129",
+  "posted": "2026-12-02T14:06:54.419786+00:00"
 }
