@@ -87,23 +87,22 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #relationalleadership #leadership #leadershipdevelopment #communication #managementtips #doerbrands #teamculture
 
-## APPROVED | `20261125-cc5874` | Doer
+## PENDING | `20261202-ccf9d9` | Listening
 
-<img src="20261125-cc5874/slide_1.png" width="240"> <img src="20261125-cc5874/slide_2.png" width="240"> <img src="20261125-cc5874/slide_3.png" width="240">
+<img src="20261202-ccf9d9/slide_1.png" width="240"> <img src="20261202-ccf9d9/slide_2.png" width="240"> <img src="20261202-ccf9d9/slide_3.png" width="240">
 
-> Doers start before they feel ready.
+> Most people don't need advice. They need to be heard.
 > 
-> “Hoping for a good future without investing in today is like a farmer waiting for a crop without ever planting any seed.”
-> — John C. Maxwell, Today Matters
+> “If you're always the smartest voice in the room, you're not hearing the room.”
 > 
-> Try this today: Name one small seed you can plant today for a goal you care about. Plant it before bed.
+> Try this today: In your next meeting, speak last. Write down one idea that came from someone else and use it.
 > 
-> What seed are you planting today? Tell me in the comments.
+> Whose idea haven't you heard yet? Tell me in the comments.
 > 
-> Save this in your journal, or share it with a trusted advisor or accountability partner who will keep you moving.
-> Follow @doer_brands. Be bold. Be empowered. Be a DOER.
+> Save this for your next 1:1 and send it to a leader you respect.
+> Follow @doer_brands for daily relational leadership.
 > 
-> #doerbrands #beadoer #maninthearena #entrepreneur #personalgrowth #bebold #endurance
+> #relationalleadership #leadership #leadershipdevelopment #servantleadership #doerbrands #leadershipcoaching #managementtips
 
 ## APPROVED | `20261125-f57645` | Doer
 
