@@ -20,7 +20,7 @@ from .caption import build_caption
 from .common import QUEUE, ROOT, load_config, load_env, read_json, write_json
 from .generate import make_posts
 from .quality import check, check_verified
-from .common import DATA
+from .common import DATA, lane_for
 from .render import render_post
 
 
@@ -45,6 +45,44 @@ def cmd_make(cfg, n):
         _save(item)
         print(f"made {pid} [{post['pillar']}] ({post['source']}): {post['quote']}")
     cmd_preview()
+
+
+def cmd_fallback(cfg, dry=False):
+    """If no post is approved, build one from a human-verified attributed quote and approve it, so the daily job still posts.
+    Relational-lane quotes are preferred. Quotes already used (queue or history) are skipped. Blocked quotes are never used."""
+    if not cfg["posting"].get("fallback_verified", True):
+        print("fallback is turned off (posting.fallback_verified: false)")
+        return 0
+    auto = os.environ.get("AUTO_APPROVE") == "1"
+    ok = {"approved"} | ({"pending"} if auto else set())
+    items = _items()
+    if any(i["status"] in ok for i in items):
+        print("approved posts are waiting; fallback not needed")
+        return 0
+    used = {i["post"]["quote"].strip().lower() for i in items} | {h["quote"].strip().lower() for h in read_json(DATA / "history.json", [])}
+    pool = [v for v in read_json(DATA / "verified_quotes.json", [])
+            if not check_verified(v) and v["quote"].strip().lower() not in used]
+    if not pool:
+        print("fallback: no unused verified quote available. Verify more quotes (workflow 5 or 5b) or approve a post.")
+        return 0
+    pool.sort(key=lambda v: (lane_for(cfg, v["pillar"])["name"] != "relational", v["quote"]))
+    v = pool[0]
+    post = dict(v, source="verified", attribution=v["author"])
+    if dry:
+        print(f"DRY RUN fallback would create and approve: [{post['pillar']}] {post['quote']} ({post['author']})")
+        return 0
+    pid = datetime.now(timezone.utc).strftime("%Y%m%d") + "-" + hashlib.sha1(post["quote"].encode()).hexdigest()[:6]
+    theme = ["dark", "white"][len(items) % 2] if cfg["brand"]["alternate_themes"] else cfg["brand"]["default_theme"]
+    slides = render_post(post, cfg, theme, QUEUE / pid)
+    item = dict(id=pid, status="approved", theme=theme, post=post, caption=build_caption(post, cfg),
+                slides=[x.name for x in slides], created=datetime.now(timezone.utc).isoformat(), fallback=True)
+    _save(item)
+    history = read_json(DATA / "history.json", [])
+    history.append({"quote": post["quote"], "pillar": post["pillar"]})
+    write_json(DATA / "history.json", history)
+    print(f"fallback: approved {pid} [{post['pillar']}] {post['quote']} ({post['author']})")
+    cmd_preview()
+    return 0
 
 
 def cmd_rebuild(cfg):
@@ -166,6 +204,7 @@ def main(argv=None):
     ab = sub.add_parser("addbank")
     for f in ("theme", "quote", "practice", "question"):
         ab.add_argument(f"--{f}", required=True)
+    fb = sub.add_parser("fallback"); fb.add_argument("--dry-run", action="store_true")
     sub.add_parser("refresh-token")
     args = ap.parse_args(argv)
     QUEUE.mkdir(exist_ok=True)
@@ -206,6 +245,7 @@ def main(argv=None):
         else:
             print("not verified")
     elif args.cmd == "rebuild": cmd_rebuild(cfg)
+    elif args.cmd == "fallback": return cmd_fallback(cfg, args.dry_run)
     elif args.cmd == "addbank": return cmd_addbank(cfg, args.theme, args.quote, args.practice, args.question)
     elif args.cmd == "check":
         miss = ig.missing_config()
@@ -233,4 +273,5 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
+    sys.exit(main())
     sys.exit(main())
