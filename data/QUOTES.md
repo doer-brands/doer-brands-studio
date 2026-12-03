@@ -142,7 +142,7 @@ POSTABLE = verified by a human against the primary source. BLOCKED = will never 
 - Source text: (none yet)
 - Machine check: Text copied exactly from your Kindle highlights export. Edition details supplied by you (Center Street, 11/16/2008, Kindle 'real page numbers' from print ISBN 0446529583).
 
-## #14 BLOCKED | Doer
+## #14 POSTABLE | Doer
 
 > Success may not come to those who don't work hard, but hard work and success are not one and the same.
 >
@@ -152,7 +152,7 @@ POSTABLE = verified by a human against the primary source. BLOCKED = will never 
 - Source text: (none yet)
 - Machine check: Text copied exactly from your Kindle highlights export. Edition details supplied by you (Center Street, 11/16/2008, Kindle 'real page numbers' from print ISBN 0446529583).
 
-## #15 BLOCKED | Bold
+## #15 POSTABLE | Bold
 
 > The problem is that we want the rewards of success without paying the price.
 >
@@ -162,7 +162,7 @@ POSTABLE = verified by a human against the primary source. BLOCKED = will never 
 - Source text: (none yet)
 - Machine check: Text copied exactly from your Kindle highlights export. Edition details supplied by you (Center Street, 11/16/2008, Kindle 'real page numbers' from print ISBN 0446529583).
 
-## #16 BLOCKED | Bold
+## #16 POSTABLE | Bold
 
 > Successful people conquer their feelings and form the habit of doing things unsuccessful people do not like to do.
 >
@@ -172,7 +172,7 @@ POSTABLE = verified by a human against the primary source. BLOCKED = will never 
 - Source text: (none yet)
 - Machine check: Text copied exactly from your Kindle highlights export. Edition details supplied by you (Center Street, 11/16/2008, Kindle 'real page numbers' from print ISBN 0446529583). Edit made: this is the first sentence of the p. 26 highlight, used alone
 
-## #17 BLOCKED | Empowered
+## #17 POSTABLE | Empowered
 
 > The most successful people in life are the ones who settle their critical issues early and manage them daily.
 >
@@ -182,7 +182,7 @@ POSTABLE = verified by a human against the primary source. BLOCKED = will never 
 - Source text: (none yet)
 - Machine check: Text copied exactly from your Kindle highlights export. Edition details supplied by you (Center Street, 11/16/2008, Kindle 'real page numbers' from print ISBN 0446529583).
 
-## #18 BLOCKED | Empowered
+## #18 POSTABLE | Empowered
 
 > Focus on the possibilities, not the problems.
 >
@@ -192,7 +192,7 @@ POSTABLE = verified by a human against the primary source. BLOCKED = will never 
 - Source text: (none yet)
 - Machine check: Text copied exactly from your Kindle highlights export. Edition details supplied by you (Center Street, 11/16/2008, Kindle 'real page numbers' from print ISBN 0446529583). Edit made: second sentence of a two-sentence highlight on p. 42; it is a complete sentence in the source
 
-## #19 BLOCKED | Empowered
+## #19 POSTABLE | Empowered
 
 > Real, sustainable change doesn't happen in a moment. It's a process.
 >
@@ -202,7 +202,7 @@ POSTABLE = verified by a human against the primary source. BLOCKED = will never 
 - Source text: (none yet)
 - Machine check: Text copied exactly from your Kindle highlights export. Edition details supplied by you (Center Street, 11/16/2008, Kindle 'real page numbers' from print ISBN 0446529583). Edit made: the highlight begins mid-sentence with a lowercase 'real'; capitalized to 'Real' for use as a standalone quote
 
-## #20 BLOCKED | Doer
+## #20 POSTABLE | Doer
 
 > Ultimately, no one can network himself to success unless he has something to offer in the first place.
 >
