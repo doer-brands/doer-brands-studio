@@ -31,6 +31,8 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-liberation
       - name: Top up the review queue
         run: python -m rl_studio.cli topup
+      - name: Fallback - use a verified quote if nothing is approved
+        run: python -m rl_studio.cli fallback ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '--dry-run' || '' }}
       - name: Push images so Instagram can fetch them
         run: |
           git config user.name "rl-bot"; git config user.email "rl-bot@users.noreply.github.com"
