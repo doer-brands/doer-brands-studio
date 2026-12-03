@@ -2,7 +2,7 @@
 
 Pending = needs your approval. Approved = will post. Use the **Approve posts** action.
 
-## PENDING | `20261125-1575c5` | Empowered
+## APPROVED | `20261125-1575c5` | Empowered
 
 <img src="20261125-1575c5/slide_1.png" width="240"> <img src="20261125-1575c5/slide_2.png" width="240"> <img src="20261125-1575c5/slide_3.png" width="240">
 
@@ -19,7 +19,7 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #doerbrands #beadoer #maninthearena #showup #discipline #mindset #entrepreneur
 
-## PENDING | `20261125-310f09` | Bold
+## APPROVED | `20261125-310f09` | Bold
 
 <img src="20261125-310f09/slide_1.png" width="240"> <img src="20261125-310f09/slide_2.png" width="240"> <img src="20261125-310f09/slide_3.png" width="240">
 
@@ -36,7 +36,7 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #doerbrands #beadoer #maninthearena #leadership #discipline #showup #bebold
 
-## PENDING | `20261125-646612` | Presence
+## APPROVED | `20261125-646612` | Presence
 
 <img src="20261125-646612/slide_1.png" width="240"> <img src="20261125-646612/slide_2.png" width="240"> <img src="20261125-646612/slide_3.png" width="240">
 
@@ -53,7 +53,7 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #relationalleadership #leadership #leadershipdevelopment #teamculture #leadershipcoaching #emotionalintelligence #servantleadership
 
-## PENDING | `20261125-cc64e5` | Accountability
+## APPROVED | `20261125-cc64e5` | Accountability
 
 <img src="20261125-cc64e5/slide_1.png" width="240"> <img src="20261125-cc64e5/slide_2.png" width="240"> <img src="20261125-cc64e5/slide_3.png" width="240">
 
@@ -70,7 +70,7 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #relationalleadership #leadership #leadershipdevelopment #trust #servantleadership #leadershipcoaching #doerbrands
 
-## PENDING | `20261201-5f0f64` | Appreciation
+## APPROVED | `20261201-5f0f64` | Appreciation
 
 <img src="20261201-5f0f64/slide_1.png" width="240"> <img src="20261201-5f0f64/slide_2.png" width="240"> <img src="20261201-5f0f64/slide_3.png" width="240">
 
@@ -87,7 +87,7 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #relationalleadership #leadership #leadershipdevelopment #communication #managementtips #doerbrands #teamculture
 
-## PENDING | `20261202-ccf9d9` | Listening
+## APPROVED | `20261202-ccf9d9` | Listening
 
 <img src="20261202-ccf9d9/slide_1.png" width="240"> <img src="20261202-ccf9d9/slide_2.png" width="240"> <img src="20261202-ccf9d9/slide_3.png" width="240">
 
@@ -104,7 +104,7 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #relationalleadership #leadership #leadershipdevelopment #servantleadership #doerbrands #leadershipcoaching #managementtips
 
-## PENDING | `20261203-079c07` | Empowered
+## APPROVED | `20261203-079c07` | Empowered
 
 <img src="20261203-079c07/slide_1.png" width="240"> <img src="20261203-079c07/slide_2.png" width="240"> <img src="20261203-079c07/slide_3.png" width="240">
 
@@ -121,7 +121,7 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #doerbrands #beadoer #maninthearena #bebold #discipline #empowered #personalgrowth
 
-## PENDING | `20261203-11e438` | Courageous Conversations
+## APPROVED | `20261203-11e438` | Courageous Conversations
 
 <img src="20261203-11e438/slide_1.png" width="240"> <img src="20261203-11e438/slide_2.png" width="240"> <img src="20261203-11e438/slide_3.png" width="240">
 
@@ -138,7 +138,7 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #relationalleadership #leadership #leadershipdevelopment #trust #servantleadership #communication #listening
 
-## PENDING | `20261203-14ee4b` | Doer
+## APPROVED | `20261203-14ee4b` | Doer
 
 <img src="20261203-14ee4b/slide_1.png" width="240"> <img src="20261203-14ee4b/slide_2.png" width="240"> <img src="20261203-14ee4b/slide_3.png" width="240">
 
@@ -155,7 +155,7 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #doerbrands #beadoer #maninthearena #endurance #showup #consistency #entrepreneur
 
-## PENDING | `20261203-370a44` | Listening
+## APPROVED | `20261203-370a44` | Listening
 
 <img src="20261203-370a44/slide_1.png" width="240"> <img src="20261203-370a44/slide_2.png" width="240"> <img src="20261203-370a44/slide_3.png" width="240">
 
@@ -172,7 +172,7 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #relationalleadership #leadership #leadershipdevelopment #doerbrands #managementtips #leadershipcoaching #teamculture
 
-## PENDING | `20261203-445ef8` | Curiosity
+## APPROVED | `20261203-445ef8` | Curiosity
 
 <img src="20261203-445ef8/slide_1.png" width="240"> <img src="20261203-445ef8/slide_2.png" width="240"> <img src="20261203-445ef8/slide_3.png" width="240">
 
@@ -190,7 +190,7 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #relationalleadership #leadership #leadershipdevelopment #communication #trust #servantleadership #teamculture
 
-## PENDING | `20261203-6a7a47` | Empowered
+## APPROVED | `20261203-6a7a47` | Empowered
 
 <img src="20261203-6a7a47/slide_1.png" width="240"> <img src="20261203-6a7a47/slide_2.png" width="240"> <img src="20261203-6a7a47/slide_3.png" width="240">
 
@@ -208,7 +208,7 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #doerbrands #beadoer #maninthearena #discipline #empowered #mindset #entrepreneur
 
-## PENDING | `20261203-6ccea1` | Curiosity
+## APPROVED | `20261203-6ccea1` | Curiosity
 
 <img src="20261203-6ccea1/slide_1.png" width="240"> <img src="20261203-6ccea1/slide_2.png" width="240"> <img src="20261203-6ccea1/slide_3.png" width="240">
 
@@ -225,7 +225,7 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #relationalleadership #leadership #leadershipdevelopment #listening #teamculture #communication #doerbrands
 
-## PENDING | `20261203-8eee7e` | Vulnerability
+## APPROVED | `20261203-8eee7e` | Vulnerability
 
 <img src="20261203-8eee7e/slide_1.png" width="240"> <img src="20261203-8eee7e/slide_2.png" width="240"> <img src="20261203-8eee7e/slide_3.png" width="240">
 
