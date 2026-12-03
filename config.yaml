@@ -7,6 +7,7 @@ posting:
   queue_target: 7
   carousel: true
   verified_ratio: 0.2
+  fallback_verified: true  
   similarity_limit: 0.55
 pillars:
 - name: Trust
