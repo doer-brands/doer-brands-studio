@@ -1,6 +1,6 @@
 {
   "id": "20261202-ccf9d9",
-  "status": "approved",
+  "status": "posted",
   "theme": "dark",
   "post": {
     "pillar": "Listening",
@@ -15,5 +15,7 @@
     "slide_2.png",
     "slide_3.png"
   ],
-  "created": "2026-12-02T14:06:05.338121+00:00"
+  "created": "2026-12-02T14:06:05.338121+00:00",
+  "media_id": "18058525658807666",
+  "posted": "2026-12-09T02:05:43.255964+00:00"
 }
