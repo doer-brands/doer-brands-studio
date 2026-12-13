@@ -20,22 +20,22 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #doerbrands #beadoer #maninthearena #consistency #leadership #bebold #discipline
 
-## APPROVED | `20261203-14ee4b` | Doer
+## PENDING | `20261213-7c6f39` | Presence
 
-<img src="20261203-14ee4b/slide_1.png" width="240"> <img src="20261203-14ee4b/slide_2.png" width="240"> <img src="20261203-14ee4b/slide_3.png" width="240">
+<img src="20261213-7c6f39/slide_1.png" width="240"> <img src="20261213-7c6f39/slide_2.png" width="240"> <img src="20261213-7c6f39/slide_3.png" width="240">
 
-> Doers start before they feel ready.
+> Attention is the rarest gift a leader gives.
 > 
-> “Finish lines are earned in the workouts you almost skipped.”
+> “Put the phone down. Few things say 'you matter' faster.”
 > 
-> Try this today: Think of a goal that matters to you. Do the one small action today that you were tempted to skip.
+> Try this today: In your next one-on-one, put your phone out of sight for the whole conversation.
 > 
-> What were you tempted to skip today? Tell me in the comments.
+> What are you looking at while people talk to you? Tell me in the comments.
 > 
-> Save this in your journal, or share it with a trusted advisor or accountability partner who will keep you moving.
-> Follow @doer_brands. Be bold. Be empowered. Be a DOER.
+> Save this for your next 1:1 and send it to a leader you respect.
+> Follow @doer_brands for daily relational leadership.
 > 
-> #doerbrands #beadoer #maninthearena #endurance #showup #consistency #entrepreneur
+> #relationalleadership #leadership #leadershipdevelopment #leadershipcoaching #teamculture #doerbrands #communication
 
 ## APPROVED | `20261203-370a44` | Listening
 
