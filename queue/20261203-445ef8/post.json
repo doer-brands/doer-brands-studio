@@ -1,6 +1,6 @@
 {
   "id": "20261203-445ef8",
-  "status": "approved",
+  "status": "posted",
   "theme": "dark",
   "post": {
     "quote": "There is no tried-and-true formula for success that can be handed down through the generations. To succeed, we must do our own thinking.",
@@ -25,5 +25,7 @@
     "slide_2.png",
     "slide_3.png"
   ],
-  "created": "2026-12-03T22:52:41.658218+00:00"
+  "created": "2026-12-03T22:52:41.658218+00:00",
+  "media_id": "17901092769420882",
+  "posted": "2026-12-14T02:38:56.351676+00:00"
 }
