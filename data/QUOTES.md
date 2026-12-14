@@ -212,7 +212,7 @@ POSTABLE = verified by a human against the primary source. BLOCKED = will never 
 - Source text: (none yet)
 - Machine check: Text copied exactly from your Kindle highlights export. Edition details supplied by you (Center Street, 11/16/2008, Kindle 'real page numbers' from print ISBN 0446529583).
 
-## #21 BLOCKED | Appreciation
+## #21 POSTABLE | Appreciation
 
 > You cannot have a bad attitude and encourage others at the same time.
 >
@@ -222,7 +222,7 @@ POSTABLE = verified by a human against the primary source. BLOCKED = will never 
 - Source text: (none yet)
 - Machine check: Text copied exactly from your Kindle highlights export. Edition details supplied by you (Center Street, 11/16/2008, Kindle 'real page numbers' from print ISBN 0446529583).
 
-## #22 BLOCKED | Trust
+## #22 POSTABLE | Trust
 
 > No amount of power, no matter how ruthlessly wielded, can guarantee success.
 >
@@ -312,7 +312,7 @@ POSTABLE = verified by a human against the primary source. BLOCKED = will never 
 - Source text: https://en.wikisource.org/wiki/Abraham_Lincoln%27s_Second_Inaugural_Address
 - Machine check: wording matched to Wikisource transcription; compare a second source such as the Library of Congress
 
-## #31 BLOCKED | Courageous Conversations
+## #31 POSTABLE | Courageous Conversations
 
 > We are not enemies, but friends. We must not be enemies. Though passion may have strained, it must not break our bonds of affection.
 >
@@ -322,7 +322,7 @@ POSTABLE = verified by a human against the primary source. BLOCKED = will never 
 - Source text: https://en.wikisource.org/wiki/Abraham_Lincoln%27s_First_Inaugural_Address
 - Machine check: wording matched to Wikisource transcription; compare a second source such as the Library of Congress
 
-## #32 BLOCKED | Bold
+## #32 POSTABLE | Bold
 
 > The only thing we have to fear is fear itself.
 >
@@ -342,7 +342,7 @@ POSTABLE = verified by a human against the primary source. BLOCKED = will never 
 - Source text: https://en.wikisource.org/wiki/We_choose_to_go_to_the_Moon
 - Machine check: wording matched to Wikisource transcription (the first 'We choose to go to the moon' is repeated for emphasis in the speech; this is the version with the full clause). Compare the JFK Library text/audio
 
-## #34 BLOCKED | Appreciation
+## #34 POSTABLE | Appreciation
 
 > One of the best ways to remain positive is to express gratitude and appreciation. Find at least one opportunity every day to tell someone how grateful you are.
 >
@@ -352,7 +352,7 @@ POSTABLE = verified by a human against the primary source. BLOCKED = will never 
 - Source text: (none yet)
 - Machine check: Text copied exactly from your Kindle highlights export (second export, 2008 Kindle iOS version).
 
-## #35 BLOCKED | Appreciation
+## #35 POSTABLE | Appreciation
 
 > Thinking about the good things helps us to be grateful. Remaining grateful helps us to have a more positive attitude.
 >
@@ -362,7 +362,7 @@ POSTABLE = verified by a human against the primary source. BLOCKED = will never 
 - Source text: (none yet)
 - Machine check: Text copied exactly from your Kindle highlights export (second export, 2008 Kindle iOS version). Edit made: first two of the three sentences in the highlight (the third sentence is omitted).
 
-## #36 BLOCKED | Presence
+## #36 POSTABLE | Presence
 
 > If you want to make a positive impact, no matter how far-reaching, start at home. Treat your family members like treasures.
 >
