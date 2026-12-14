@@ -37,22 +37,22 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #relationalleadership #leadership #leadershipdevelopment #leadershipcoaching #teamculture #doerbrands #communication
 
-## APPROVED | `20261203-370a44` | Listening
+## PENDING | `20261214-203247` | Vulnerability
 
-<img src="20261203-370a44/slide_1.png" width="240"> <img src="20261203-370a44/slide_2.png" width="240"> <img src="20261203-370a44/slide_3.png" width="240">
+<img src="20261214-203247/slide_1.png" width="240"> <img src="20261214-203247/slide_2.png" width="240"> <img src="20261214-203247/slide_3.png" width="240">
 
-> Most people don't need advice. They need to be heard.
+> Going first makes it safe for everyone else.
 > 
-> “Silence is a leadership tool. Ask the question, then let the quiet do its work.”
+> “I'm not a perfect leader. The best thing I can offer is that I'm on your side.”
 > 
-> Try this today: Ask one open question in your next meeting and count slowly to five before you speak again.
+> Try this today: Say it plainly to someone you lead: 'I want you to succeed, and I'm here to help you get there.'
 > 
-> What happens when you let the silence run? Tell me in the comments.
+> What would change if your team knew you were on their side? Tell me in the comments.
 > 
 > Save this for your next 1:1 and send it to a leader you respect.
 > Follow @doer_brands for daily relational leadership.
 > 
-> #relationalleadership #leadership #leadershipdevelopment #doerbrands #managementtips #leadershipcoaching #teamculture
+> #relationalleadership #leadership #leadershipdevelopment #trust #leadershipcoaching #servantleadership #teamculture
 
 ## APPROVED | `20261203-445ef8` | Curiosity
 
