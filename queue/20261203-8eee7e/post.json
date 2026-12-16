@@ -1,6 +1,6 @@
 {
   "id": "20261203-8eee7e",
-  "status": "approved",
+  "status": "posted",
   "theme": "white",
   "post": {
     "pillar": "Vulnerability",
@@ -15,5 +15,7 @@
     "slide_2.png",
     "slide_3.png"
   ],
-  "created": "2026-12-03T18:26:43.512188+00:00"
+  "created": "2026-12-03T18:26:43.512188+00:00",
+  "media_id": "18151827598598815",
+  "posted": "2026-12-16T07:46:38.813677+00:00"
 }
