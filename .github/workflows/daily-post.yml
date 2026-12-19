@@ -3,7 +3,7 @@ name: 3 - Daily post
 # Secrets needed: IG_USER_ID, IG_ACCESS_TOKEN  (optional: ANTHROPIC_API_KEY)
 on:
   schedule:
-    - cron: "37 16 * * *"   # 16:37 UTC = 9:37am Arizona / 12:37pm US Eastern (EDT). Change the hour to taste.
+    - cron: "0 16 * * *"   # 16:00 UTC = 9am Arizona / 12pm US Eastern (EDT). Change the hour to taste.
   workflow_dispatch:
     inputs:
       dry_run:
@@ -38,8 +38,14 @@ jobs:
           git config user.name "rl-bot"; git config user.email "rl-bot@users.noreply.github.com"
           git add -A
           git diff --cached --quiet || git commit -m "queue update"
-          git pull --rebase
-          git push
+          ok=0
+          for i in 1 2 3 4 5; do
+            if timeout 90 git pull --rebase && timeout 90 git push; then ok=1; break; fi
+            echo "attempt $i failed (network or push conflict); retrying in $((i*20))s"
+            git rebase --abort 2>/dev/null || true
+            sleep $((i*20))
+          done
+          [ "$ok" = 1 ] || { echo "Could not save after 5 attempts"; exit 1; }
           sleep 20
       - name: Publish next approved post
         # This step FAILS (and GitHub emails you) when no approved post is left. That is your reminder to approve more.
@@ -47,7 +53,14 @@ jobs:
       - name: Save status
         if: always()
         run: |
+          git config user.name "rl-bot"; git config user.email "rl-bot@users.noreply.github.com"
           git add -A
           git diff --cached --quiet || git commit -m "post status"
-          git pull --rebase
-          git push
+          ok=0
+          for i in 1 2 3 4 5; do
+            if timeout 90 git pull --rebase && timeout 90 git push; then ok=1; break; fi
+            echo "attempt $i failed (network or push conflict); retrying in $((i*20))s"
+            git rebase --abort 2>/dev/null || true
+            sleep $((i*20))
+          done
+          [ "$ok" = 1 ] || { echo "Could not save after 5 attempts"; exit 1; }
