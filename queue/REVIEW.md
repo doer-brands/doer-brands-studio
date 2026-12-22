@@ -20,22 +20,22 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #doerbrands #beadoer #maninthearena #bebold #showup #empowered #personalgrowth
 
-## APPROVED | `20261214-2279f1` | Courageous Conversations
+## PENDING | `20261222-8f3a50` | Courageous Conversations
 
-<img src="20261214-2279f1/slide_1.png" width="240"> <img src="20261214-2279f1/slide_2.png" width="240"> <img src="20261214-2279f1/slide_3.png" width="240">
+<img src="20261222-8f3a50/slide_1.png" width="240"> <img src="20261222-8f3a50/slide_2.png" width="240"> <img src="20261222-8f3a50/slide_3.png" width="240">
 
 > Clarity is a form of kindness.
 > 
-> “The talk you're dreading is usually smaller than the story you've been telling yourself about it.”
+> “Back your people in public. Challenge them in private. Both come from caring.”
 > 
-> Try this today: Write down the worst case and the most likely case. Then have the conversation within two days.
+> Try this today: Praise someone's work in front of others today. If a hard conversation is due, plan to have it privately.
 > 
-> What story are you telling yourself? Tell me in the comments.
+> What needs to be said in private? Tell me in the comments.
 > 
 > Save this for your next 1:1 and send it to a leader you respect.
 > Follow @doer_brands for daily relational leadership.
 > 
-> #relationalleadership #leadership #leadershipdevelopment #trust #emotionalintelligence #managementtips #communication
+> #relationalleadership #leadership #leadershipdevelopment #emotionalintelligence #managementtips #teamculture #servantleadership
 
 ## APPROVED | `20261214-29d8bd` | Accountability
 
