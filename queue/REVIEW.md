@@ -37,23 +37,23 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #relationalleadership #leadership #leadershipdevelopment #emotionalintelligence #managementtips #teamculture #servantleadership
 
-## APPROVED | `20261214-29d8bd` | Accountability
+## PENDING | `20261223-ad477e` | Appreciation
 
-<img src="20261214-29d8bd/slide_1.png" width="240"> <img src="20261214-29d8bd/slide_2.png" width="240"> <img src="20261214-29d8bd/slide_3.png" width="240">
+<img src="20261223-ad477e/slide_1.png" width="240"> <img src="20261223-ad477e/slide_2.png" width="240"> <img src="20261223-ad477e/slide_3.png" width="240">
 
-> High standards and real care can live together.
+> People do better work when they know it matters.
 > 
-> “With malice toward none; with charity for all; with firmness in the right, as God gives us to see the right, let us strive on to finish the work we are in.”
-> — Abraham Lincoln, Second Inaugural Address
+> “One of the best ways to remain positive is to express gratitude and appreciation. Find at least one opportunity every day to tell someone how grateful you are.”
+> — John C. Maxwell, Today Matters
 > 
-> Try this today: In your next hard conversation, hold both: be firm on the standard and generous toward the person.
+> Try this today: Tell one person today, in a message or in person, exactly what you're grateful to them for. Be specific about what they did.
 > 
-> Where can you be firm and kind at the same time? Tell me in the comments.
+> Who haven't you thanked yet? Tell me in the comments.
 > 
 > Save this for your next 1:1 and send it to a leader you respect.
 > Follow @doer_brands for daily relational leadership.
 > 
-> #relationalleadership #leadership #leadershipdevelopment #teamculture #servantleadership #managementtips #communication
+> #relationalleadership #leadership #leadershipdevelopment #listening #teamculture #trust #servantleadership
 
 ## APPROVED | `20261214-808e50` | Trust
 
