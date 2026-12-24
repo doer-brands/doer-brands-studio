@@ -55,22 +55,22 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #relationalleadership #leadership #leadershipdevelopment #listening #teamculture #trust #servantleadership
 
-## APPROVED | `20261214-808e50` | Trust
+## PENDING | `20261224-01f4f9` | Listening
 
-<img src="20261214-808e50/slide_1.png" width="240"> <img src="20261214-808e50/slide_2.png" width="240"> <img src="20261214-808e50/slide_3.png" width="240">
+<img src="20261224-01f4f9/slide_1.png" width="240"> <img src="20261224-01f4f9/slide_2.png" width="240"> <img src="20261224-01f4f9/slide_3.png" width="240">
 
-> Trust is built in small moments.
+> Most people don't need advice. They need to be heard.
 > 
-> “Credit travels down and blame travels up. Your team notices which way yours goes.”
+> “The quietest person on your team often has the clearest view. Go ask them.”
 > 
-> Try this today: In your next meeting, name two people who made the result possible. If something went wrong, take responsibility before anyone asks.
+> Try this today: Invite one quieter team member to a short one-on-one. Ask what they see that others may be missing.
 > 
-> Which way do credit and blame travel on your team? Tell me in the comments.
+> Who on your team haven't you heard from? Tell me in the comments.
 > 
 > Save this for your next 1:1 and send it to a leader you respect.
 > Follow @doer_brands for daily relational leadership.
 > 
-> #relationalleadership #leadership #leadershipdevelopment #communication #managementtips #servantleadership #leadershipcoaching
+> #relationalleadership #leadership #leadershipdevelopment #leadershipcoaching #trust #doerbrands #listening
 
 ## APPROVED | `20261214-81513a` | Bold
 
