@@ -72,22 +72,22 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #relationalleadership #leadership #leadershipdevelopment #leadershipcoaching #trust #doerbrands #listening
 
-## APPROVED | `20261214-81513a` | Bold
+## PENDING | `20261225-c1135a` | Doer
 
-<img src="20261214-81513a/slide_1.png" width="240"> <img src="20261214-81513a/slide_2.png" width="240"> <img src="20261214-81513a/slide_3.png" width="240">
+<img src="20261225-c1135a/slide_1.png" width="240"> <img src="20261225-c1135a/slide_2.png" width="240"> <img src="20261225-c1135a/slide_3.png" width="240">
 
-> Bold is a decision, not a feeling.
+> Doers start before they feel ready.
 > 
-> “I've struggled with confidence my whole life. Doing it anyway has been my best answer.”
+> “Feeling like it is optional. Showing up isn't.”
 > 
-> Try this today: Do one thing today that your confidence says you can't yet do, even if you do it imperfectly.
+> Try this today: Put tomorrow's workout or key task on your calendar tonight as an appointment, not a wish.
 > 
-> What would you try if confidence weren't a requirement? Tell me in the comments.
+> What appointment are you making with yourself? Tell me in the comments.
 > 
 > Save this in your journal, or share it with a trusted advisor or accountability partner who will keep you moving.
 > Follow @doer_brands. Be bold. Be empowered. Be a DOER.
 > 
-> #doerbrands #beadoer #maninthearena #personalgrowth #showup #discipline #consistency
+> #doerbrands #beadoer #maninthearena #consistency #discipline #bebold #entrepreneur
 
 ## APPROVED | `20261214-a3c2fb` | Appreciation
 
