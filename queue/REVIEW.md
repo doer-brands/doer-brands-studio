@@ -89,22 +89,22 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #doerbrands #beadoer #maninthearena #consistency #discipline #bebold #entrepreneur
 
-## APPROVED | `20261214-a3c2fb` | Appreciation
+## PENDING | `20261226-95e833` | Trust
 
-<img src="20261214-a3c2fb/slide_1.png" width="240"> <img src="20261214-a3c2fb/slide_2.png" width="240"> <img src="20261214-a3c2fb/slide_3.png" width="240">
+<img src="20261226-95e833/slide_1.png" width="240"> <img src="20261226-95e833/slide_2.png" width="240"> <img src="20261226-95e833/slide_3.png" width="240">
 
-> People do better work when they know it matters.
+> Trust is built in small moments.
 > 
-> “A sincere, specific thank-you costs a minute. Few things return more.”
+> “You earn trust by what you do when nobody is checking.”
 > 
-> Try this today: Write a three-sentence note: what they did, the effect it had, and your thanks. Send it today.
+> Try this today: Finish one commitment today that no one would notice if you skipped it. Do it fully.
 > 
-> Who gets your note today? Tell me in the comments.
+> What would you do differently if nobody checked? Tell me in the comments.
 > 
 > Save this for your next 1:1 and send it to a leader you respect.
 > Follow @doer_brands for daily relational leadership.
 > 
-> #relationalleadership #leadership #leadershipdevelopment #servantleadership #communication #leadershipcoaching #doerbrands
+> #relationalleadership #leadership #leadershipdevelopment #leadershipcoaching #doerbrands #managementtips #servantleadership
 
 ## APPROVED | `20261214-cef401` | Bold
 
