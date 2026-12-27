@@ -106,19 +106,37 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #relationalleadership #leadership #leadershipdevelopment #leadershipcoaching #doerbrands #managementtips #servantleadership
 
-## APPROVED | `20261214-cef401` | Bold
+## PENDING | `20261227-880edb` | Bold
 
-<img src="20261214-cef401/slide_1.png" width="240"> <img src="20261214-cef401/slide_2.png" width="240"> <img src="20261214-cef401/slide_3.png" width="240">
+<img src="20261227-880edb/slide_1.png" width="240"> <img src="20261227-880edb/slide_2.png" width="240"> <img src="20261227-880edb/slide_3.png" width="240">
 
 > Bold is a decision, not a feeling.
 > 
-> “Confidence is built the way strength is built: one honest rep at a time.”
+> “Boldness isn't the absence of fear. It's starting before fear gets a vote.”
 > 
-> Try this today: Choose one skill you want to be confident in. Practice it for fifteen minutes today, with no audience.
+> Try this today: Pick something you've been avoiding and take the first step within the next hour, before you can talk yourself out of it.
 > 
-> Which skill will you practice today? Tell me in the comments.
+> What will you start before fear gets a vote? Tell me in the comments.
 > 
 > Save this in your journal, or share it with a trusted advisor or accountability partner who will keep you moving.
 > Follow @doer_brands. Be bold. Be empowered. Be a DOER.
 > 
-> #doerbrands #beadoer #maninthearena #entrepreneur #leadership #discipline #endurance
+> #doerbrands #beadoer #maninthearena #entrepreneur #empowered #leadership #consistency
+
+## APPROVED | `20261227-52484d` | Presence
+
+<img src="20261227-52484d/slide_1.png" width="240"> <img src="20261227-52484d/slide_2.png" width="240"> <img src="20261227-52484d/slide_3.png" width="240">
+
+> Attention is the rarest gift a leader gives.
+> 
+> “If you want to make a positive impact, no matter how far-reaching, start at home. Treat your family members like treasures.”
+> — John C. Maxwell, Today Matters
+> 
+> Try this today: Give your family your full attention for ten minutes today: phone away, no multitasking. Ask one real question and listen.
+> 
+> Who at home needs your full attention this week? Tell me in the comments.
+> 
+> Save this for your next 1:1 and send it to a leader you respect.
+> Follow @doer_brands for daily relational leadership.
+> 
+> #relationalleadership #leadership #leadershipdevelopment #listening #doerbrands #managementtips #communication
