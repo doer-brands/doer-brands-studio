@@ -1,6 +1,6 @@
 {
   "id": "20261229-7389f5",
-  "status": "approved",
+  "status": "posted",
   "theme": "white",
   "post": {
     "quote": "No amount of power, no matter how ruthlessly wielded, can guarantee success.",
@@ -26,5 +26,7 @@
     "slide_3.png"
   ],
   "created": "2026-12-29T00:47:15.784709+00:00",
-  "fallback": true
+  "fallback": true,
+  "media_id": "18426727279086505",
+  "posted": "2026-12-29T00:48:10.477947+00:00"
 }
