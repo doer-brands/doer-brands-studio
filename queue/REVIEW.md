@@ -123,20 +123,20 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #doerbrands #beadoer #maninthearena #entrepreneur #empowered #leadership #consistency
 
-## APPROVED | `20261227-52484d` | Presence
+## APPROVED | `20261229-7389f5` | Trust
 
-<img src="20261227-52484d/slide_1.png" width="240"> <img src="20261227-52484d/slide_2.png" width="240"> <img src="20261227-52484d/slide_3.png" width="240">
+<img src="20261229-7389f5/slide_1.png" width="240"> <img src="20261229-7389f5/slide_2.png" width="240"> <img src="20261229-7389f5/slide_3.png" width="240">
 
-> Attention is the rarest gift a leader gives.
+> Trust is built in small moments.
 > 
-> “If you want to make a positive impact, no matter how far-reaching, start at home. Treat your family members like treasures.”
+> “No amount of power, no matter how ruthlessly wielded, can guarantee success.”
 > — John C. Maxwell, Today Matters
 > 
-> Try this today: Give your family your full attention for ten minutes today: phone away, no multitasking. Ask one real question and listen.
+> Try this today: Ask someone you lead: 'What's one way I could earn more of your trust?' Listen without defending.
 > 
-> Who at home needs your full attention this week? Tell me in the comments.
+> Are you relying on position or on relationship? Tell me in the comments.
 > 
 > Save this for your next 1:1 and send it to a leader you respect.
 > Follow @doer_brands for daily relational leadership.
 > 
-> #relationalleadership #leadership #leadershipdevelopment #listening #doerbrands #managementtips #communication
+> #relationalleadership #leadership #leadershipdevelopment #emotionalintelligence #teamculture #managementtips #leadershipcoaching
