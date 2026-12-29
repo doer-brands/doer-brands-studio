@@ -1,6 +1,6 @@
 {
   "id": "20261229-a75044",
-  "status": "approved",
+  "status": "posted",
   "theme": "dark",
   "post": {
     "quote": "No executive has ever suffered because his subordinates were strong and effective.",
@@ -26,5 +26,7 @@
     "slide_3.png"
   ],
   "created": "2026-12-29T22:23:28.282294+00:00",
-  "fallback": true
+  "fallback": true,
+  "media_id": "18124082165094975",
+  "posted": "2026-12-29T22:24:22.654947+00:00"
 }
