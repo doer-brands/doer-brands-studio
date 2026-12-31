@@ -1,6 +1,6 @@
 {
   "id": "20261231-236064",
-  "status": "approved",
+  "status": "posted",
   "theme": "white",
   "post": {
     "quote": "Thinking about the good things helps us to be grateful. Remaining grateful helps us to have a more positive attitude.",
@@ -26,5 +26,7 @@
     "slide_3.png"
   ],
   "created": "2026-12-31T00:05:51.971609+00:00",
-  "fallback": true
+  "fallback": true,
+  "media_id": "18122989259043258",
+  "posted": "2026-12-31T00:06:47.617395+00:00"
 }
