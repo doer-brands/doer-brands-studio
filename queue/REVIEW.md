@@ -123,20 +123,20 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #doerbrands #beadoer #maninthearena #entrepreneur #empowered #leadership #consistency
 
-## APPROVED | `20261229-a75044` | Trust
+## APPROVED | `20261231-236064` | Appreciation
 
-<img src="20261229-a75044/slide_1.png" width="240"> <img src="20261229-a75044/slide_2.png" width="240"> <img src="20261229-a75044/slide_3.png" width="240">
+<img src="20261231-236064/slide_1.png" width="240"> <img src="20261231-236064/slide_2.png" width="240"> <img src="20261231-236064/slide_3.png" width="240">
 
-> Trust is built in small moments.
+> People do better work when they know it matters.
 > 
-> “No executive has ever suffered because his subordinates were strong and effective.”
-> — Peter F. Drucker, The Effective Executive
+> “Thinking about the good things helps us to be grateful. Remaining grateful helps us to have a more positive attitude.”
+> — John C. Maxwell, Today Matters
 > 
-> Try this today: Ask one person on your team where they could take on more, then give them a real stretch assignment this week.
+> Try this today: Before your next team conversation, name one good thing about the person or the work, and say it out loud first.
 > 
-> Whose strength are you making room for? Tell me in the comments.
+> What good thing are you overlooking in your team? Tell me in the comments.
 > 
 > Save this for your next 1:1 and send it to a leader you respect.
 > Follow @doer_brands for daily relational leadership.
 > 
-> #relationalleadership #leadership #leadershipdevelopment #servantleadership #doerbrands #managementtips #emotionalintelligence
+> #relationalleadership #leadership #leadershipdevelopment #trust #teamculture #servantleadership #doerbrands
