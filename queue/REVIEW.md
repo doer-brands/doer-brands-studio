@@ -123,20 +123,20 @@ Pending = needs your approval. Approved = will post. Use the **Approve posts** a
 > 
 > #doerbrands #beadoer #maninthearena #entrepreneur #empowered #leadership #consistency
 
-## APPROVED | `20261231-236064` | Appreciation
+## APPROVED | `20261231-8825ea` | Courageous Conversations
 
-<img src="20261231-236064/slide_1.png" width="240"> <img src="20261231-236064/slide_2.png" width="240"> <img src="20261231-236064/slide_3.png" width="240">
+<img src="20261231-8825ea/slide_1.png" width="240"> <img src="20261231-8825ea/slide_2.png" width="240"> <img src="20261231-8825ea/slide_3.png" width="240">
 
-> People do better work when they know it matters.
+> Clarity is a form of kindness.
 > 
-> “Thinking about the good things helps us to be grateful. Remaining grateful helps us to have a more positive attitude.”
-> — John C. Maxwell, Today Matters
+> “We are not enemies, but friends. We must not be enemies. Though passion may have strained, it must not break our bonds of affection.”
+> — Abraham Lincoln, First Inaugural Address
 > 
-> Try this today: Before your next team conversation, name one good thing about the person or the work, and say it out loud first.
+> Try this today: Before a disagreement today, say out loud: 'We're on the same side here.' Then talk it through.
 > 
-> What good thing are you overlooking in your team? Tell me in the comments.
+> Who do you need to remind that you're on their side? Tell me in the comments.
 > 
 > Save this for your next 1:1 and send it to a leader you respect.
 > Follow @doer_brands for daily relational leadership.
 > 
-> #relationalleadership #leadership #leadershipdevelopment #trust #teamculture #servantleadership #doerbrands
+> #relationalleadership #leadership #leadershipdevelopment #doerbrands #teamculture #communication #servantleadership
